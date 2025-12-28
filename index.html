@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PassGuard</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <div class="logo">
+        <div class="title">PassGuard</div>
+        <div class="subtitle">Lưu trữ mật khẩu an toàn trên trình duyệt</div>
+        <div class="btn" id="openAddBtn">+ Thêm Tài Khoản</div>
+      </div>
+      <div class="search" id="searchhh">
+        🔍 Tìm kiếm trang web hoặc tên đăng nhập
+      </div>
+
+      <div class="list123" id="list"></div>
+    </div>
+
+    <div id="addModal" class="overlay">
+      <div class="modal">
+        <div class="modal-header">
+          <div class="modal-title">Thêm Tài Khoản Mới</div>
+          <span class="close-x" id="closeX">&times;</span>
+        </div>
+
+        <div class="input-group">
+          <label>Tên Trang Web</label>
+          <input
+            type="text"
+            id="webName"
+            placeholder="Ví dụ: Facebook, Github..."
+          />
+        </div>
+
+        <div class="input-group">
+          <label>Tên Đăng Nhập</label>
+          <input type="text" id="username" placeholder="Email hoặc Username" />
+        </div>
+
+        <div class="input-group">
+          <label>Mật Khẩu</label>
+          <div class="password-wrapper">
+            <input type="password" id="password" placeholder="Nhập mật khẩu" />
+          </div>
+        </div>
+
+        <div class="modal-actions">
+          <button class="btn-text" id="btnCancelAdd">Thoát</button>
+          <button class="btn-submit" id="btnSave">Lưu Dữ Liệu</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="deleteModal" class="overlay">
+      <div class="modal">
+        <div id="deleteText"></div>
+        <div class="actions">
+          <div class="btn gray" id="btnCancelDelete">Hủy</div>
+          <div class="btn" id="btnConfirmDelete">OK</div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
